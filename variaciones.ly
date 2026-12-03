@@ -57,16 +57,16 @@ bajo = {
   \bar "||"
 
   %% cc. 57–60
-  la,4 r4 r8 fas,8                                         | % c.57
+  la,4 r4 r8 fas,8                                        | % c.57
   dos4. si,16 dos16 re4                                   | % c.58
   sol,4 la,8 las,8 si,4                                   | % c.59
   dos4 re4 mi4 \bar "||"                                  | % c.60
 
   %% cc. 61–64 · bajo en tresillos
-  \tuplet 3/2 4 { la4 la8 sols8 fas8 mi8 fas8 mi8 re8 | % c.61
+  \tuplet 3/2 4 { la4 la8 sols8 fas8 mi8 fas8 mi8 re8     | % c.61
   dos8 mi8 la8 si,8 mi8 sols8 las,4 dos8                  | % c.62
-  re8 dos8 si,8 la,4. fas,8 mi,8 fas,8                    | % c.63
-  sols,8 la,8 si,8 dos8 res8 mi8 mi,4. } \bar "||"         | % c.64
+  re8 dos8 si,8 la,4 sols,8 fas,8 mi,8 fas,8              | % c.63
+  sols,8 la,8 si,8 dos8 res8 mi8 mi,4. } \bar "||"        | % c.64
 
   %% cc. 65–68 · bajo de quintas (1ª vez, termina en Mi)
   la,4 r4 re4                                             | % c.65
@@ -88,8 +88,8 @@ bajo = {
 
   %% cc. 77–92 · Fa# menor
   \celulamenor \bar "||"     % cc. 77–80 · variación en Fa# menor
-  \celulamenor \bar "||"     % cc. 81–84 · hueco (1ª vez)
-  \celulamenor \bar "||"     % cc. 85–88 · hueco (2ª vez)
+  \celulamenor \bar "||"     % cc. 81–84 · A en tresillos
+  \celulamenor \bar "||"     % cc. 85–88 · S y A en tresillos
   \celulamenora              % cc. 89–92 · con la 4ª voz, vuelta a La
 
   %% cc. 93–97 · final: Si – Do# – Re – Mi – La
@@ -174,5 +174,5 @@ musica = \new PianoStaff << \superior \inferior >>
 %% 2. AUDIO (MIDI → MP3), con articulación
 \score {
   \articulate \musica
-  \midi { \tempo 4 = 70 }
+  \midi { \tempo 4 = 69 }
 }
