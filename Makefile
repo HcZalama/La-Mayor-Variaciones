@@ -10,6 +10,9 @@ else
   MID = $(OUT)/$(MAIN).midi
 endif
 
+# Silence at the start of the MP3, in milliseconds
+SILENCE = 1500
+
 # SoundFont used on Windows (override: make SF2=path/to/other.sf2)
 SF2 ?= E:/fluidsynth/GeneralUser-GS.sf2
 
@@ -25,9 +28,9 @@ $(OUT)/$(MAIN).pdf $(MID) &: $(SRC)
 ifeq ($(OS),Windows_NT)
 
 # MIDI -> MP3 (FluidSynth renders a temporary .wav, FFmpeg encodes it)
-$(OUT)/$(MAIN).mp3: $(MID)
+$(OUT)/$(MAIN).mp3: $(MID) Makefile
 	fluidsynth -ni -q -g 1.0 -r 44100 -F $(OUT)/$(MAIN).wav $(SF2) $<
-	ffmpeg -y -loglevel error -i $(OUT)/$(MAIN).wav -q:a 2 $@
+	ffmpeg -y -loglevel error -i $(OUT)/$(MAIN).wav -af adelay=$(SILENCE):all=1 -q:a 2 $@
 	@rm -f $(OUT)/$(MAIN).wav
 
 play: $(MID)
@@ -36,8 +39,8 @@ play: $(MID)
 else
 
 # MIDI -> MP3 (TiMidity renders, FFmpeg encodes; no big .wav on disk)
-$(OUT)/$(MAIN).mp3: $(MID)
-	timidity -Ow -o - $< 2>/dev/null | ffmpeg -y -loglevel error -i - -q:a 2 $@
+$(OUT)/$(MAIN).mp3: $(MID) Makefile
+	timidity -Ow -o - $< 2>/dev/null | ffmpeg -y -loglevel error -i - -af adelay=$(SILENCE):all=1 -q:a 2 $@
 
 play: $(MID)
 	timidity $<
