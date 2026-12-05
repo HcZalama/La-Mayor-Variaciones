@@ -21,14 +21,14 @@ material = {
       %mi8 dos si re sols, si
       dos4 la4 fas'4                              | % c.1
       si,4 mi8 re8 dos4                           | % c.2
-      re4 \tuplet 3/2 { mi4 re16 mi16 } fas8 si,8 | % c.3
-      dos8 si8 la4 sols4\prall                    | % c.4
+      re4 mi8. re32 mi fas4 | % c.3
+      mi8  dos16 si la4 sols4\prall                    | % c.4
     }
     {                                               % A
       mi4 dos4 re8 la'8                           | % c.1
       sols2 la4                                   | % c.2
-      si4 la4 r4                                  | % c.3
-      mi8 re8 dos8 si16 dos16 re8 mi8             | % c.4
+      si4 la4 la,8 si16 la                                  | % c.3
+      sols8 la dos8 si16 dos16 re8 mi8             | % c.4
     }
     \vacio \vacio                                   % X Y
 
@@ -278,15 +278,15 @@ material = {
   %% ── Bloque 17 · cc. 65–68 · S + A · bajo de quintas (1ª vez)
   \bloque
     {                                                     % S
-      mi4 la8 mi8 fas16 mi16 re16 dos16                | % c.65
-      si8 mi16 fas16 sols8 re8 mi16 re16 dos16 si16     | % c.66
-      la8 re16 mi16 fas8 dos8 res16 fas mi res    | % c.67
+      mi4 la8 mi8 fas8 re16 dos16                | % c.65
+      si8 sols'16 la si8 re,8 mi8 dos16 si16     | % c.66
+      la8 fas'16 sols la8 dos,8 res16 fas mi res    | % c.67
       mi16 re16 dos8 si16 dos16 re8 sols,16 la16 si8    | % c.68
     }
     {                                                     % A
-      dos'4 r8 dos16 si16 la sols fas8~                          | % c.65
-      fas16 sols r8 r8 si16 la16 sols fas mi8~                           | % c.66
-      mi16 fas r8 r8 la16 sols16 fas8 sols16 la            | % c.67
+      dos'4 r8 dos16 si16 la8 fas8                          | % c.65
+      re8 si8  r8 si'16 la16 sols8 mi8
+      dos8 la8 r8 la'16 sols16 fas8 sols16 la            | % c.67
       sols8 la8 sols8 fas8 si,8 re8                    | % c.68
     }
     \vacio \vacio                                         % X Y
@@ -300,9 +300,9 @@ material = {
       sols16 fas16 mi16 fas16 sols16 fas16 mi16 fas16 sols8 fas16 sols16 | % c.72
     }
     {                                                                      % A
-      dos4 r16 mi re dos re8 r8                                               | % c.69
-      r4 r16 re16 dos16 si16 dos8 r8                                | % c.70
-      r4  r16 dos16 si16 la16 sols fas r8                                | % c.71
+      dos4 r16 re dos si la8 r8                                               | % c.69
+      r4 r16 dos si la sols8 r8                                | % c.70
+      r4  r16  si16 la16 sols fas8 r8                                | % c.71
       si16 la16 sols16 la16 si16 la16 sols16 la16 si8 la16 si16          | % c.72
     }
     \vacio \vacio                                                          % X Y
@@ -362,14 +362,14 @@ material = {
     {                                                                                              % S
       \tuplet 3/2 4 { fas4. fas8 mis8 fas8 mi8 la,8 mi'8                                         | % c.85
       fas8 re8 dos8 re8 do8 re8~ re8 mi16 fas16 sol8                                             | % c.86
-      sol8 fas8 sol8 la8 fas8 do8 re8 si8 sol8                                                   | % c.87
-      mis4. } r8 dos'16 dos16 dos8 dos16 dos16                                                   | % c.88
+      sol8 fas8 sol8 la8 do, fas sol si, re                                                   | % c.87
+      dos4. } r8 dos16 dos16 dos8 dos16 dos16                                                   | % c.88
     }
     {                                                                                              % A
       \aSup \undo \omit TupletNumber \tuplet 3/2 4 { la8 la'8 sols8 la8 sols8 la8 sols8 mi8 dos8 | % c.85
       re8 fas8 mi8 fas8 mi8 fas8 re8 si8 sol8                                                    | % c.86
-      do8 re8 si8 do8 re8 la'8 sol8 re8 si8                                                      | % c.87
-      sols4.\prall} r4 r4                                                                        | % c.88
+      do8 re8 si8 do8 fas la sol8 re8 fas8                                                      | % c.87
+      mis4.\prall} r4 r4                                                                        | % c.88
     }
     \vacio \vacio                                                                                  % X Y
 
@@ -385,7 +385,7 @@ material = {
     \vacio                                                                        % A
     \fixed do {                                                                   % X
       \xInf \voiceThree s2.                                                     | % c.89
-      mi4 fas4 fas4                                                             | % c.90
+      mi,4 fas4 fas4                                                             | % c.90
       sol4 mi4 r4                                                               | % c.91
       dos'2 res'8. r16                                                          | % c.92
     }
