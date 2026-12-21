@@ -38,66 +38,66 @@ celulamenora = { fas2 dos4  | la,4  re4 si,4  | mi4 la,4 si,4 | dos2 do8. r16 }
 %% Los saltos de sistema NO van aquí: los pone "estructura" (abajo),
 %% siempre cada 8 compases.
 bajo = {
-  \repeat unfold 6 { \celula \bar "||" \celula }
+  \repeat unfold 7 { \celula \bar "||" \celula }   % cc. 1–56 (14 células; cada repeat = 2)
 
-  %% cc. 49–52 · dúo en el pentagrama del bajo (arriba: el tema en S;
+  %% cc. 57–60 · dúo en el pentagrama del bajo (arriba: el tema en S;
   %%            la otra voz del dúo está en voces.ly, voz X)
-  la,4 dos4 si,4                                          | % c.49
-  sols,4 la,4 re4                                         | % c.50
-  sol4 fas4 si,4                                          | % c.51
-  dos8 re8 mi2                                            | % c.52
+  la,4 dos4 si,4                                          | % c.57
+  sols,4 la,4 re4                                         | % c.58
+  sol4 fas4 si,4                                          | % c.59
+  dos8 re8 mi2                                            | % c.60
 
-  %% cc. 53–56 · variación del bajo en semicorcheas (arriba: el tema en S)
+  %% cc. 61–64 · variación del bajo en semicorcheas (arriba: el tema en S)
   %% OJO: el bajo se escribe en alturas ABSOLUTAS (do = Do3, do' = Do4).
-  la4 r16 dos16 re16 mi16 fas16 sols16 la16 si16          | % c.53
-  sols8 si,8 mi8 sols8 la16 sols16 la16 dos16             | % c.54
-  re8 si,8 la,16 la16 sols16 la16 fas16 mi16 fas16 si,16  | % c.55
-  sols8 la16 si16 la8 dos16 si,16 dos16 la16 mi16 sols16  | % c.56
+  la4 r16 dos16 re16 mi16 fas16 sols16 la16 si16          | % c.61
+  sols8 si,8 mi8 sols8 la16 sols16 la16 dos16             | % c.62
+  re8 si,8 la,16 la16 sols16 la16 fas16 mi16 fas16 si,16  | % c.63
+  sols8 la16 si16 la8 dos16 si,16 dos16 la16 mi16 sols16  | % c.64
 
   \bar "||"
 
-  %% cc. 57–60
-  la,4 r4 r8 fas,8                                        | % c.57
-  dos4. si,16 dos16 re4                                   | % c.58
-  sol,4 la,8 las,8 si,4                                   | % c.59
-  dos4 re4 mi4 \bar "||"                                  | % c.60
+  %% cc. 65–68
+  la4 sols4 la8 fas8                                        | % c.65
+  dos4. si,16 dos16 re4                                   | % c.66
+  sol,4 la,8 las,8 si,4                                   | % c.67
+  dos4 re4 mi4 \bar "||"                                  | % c.68
 
-  %% cc. 61–64 · bajo en tresillos
-  \tuplet 3/2 4 { la4 la8 sols8 fas8 mi8 fas8 mi8 re8     | % c.61
-  dos8 mi8 la8 si,8 mi8 sols8 las,4 dos8                  | % c.62
-  re8 dos8 si,8 la,4 sols,8 fas,8 mi,8 fas,8              | % c.63
-  sols,8 la,8 si,8 dos8 res8 mi8 mi,4. } \bar "||"        | % c.64
+  %% cc. 69–72 · bajo en tresillos
+  \tuplet 3/2 4 { la4 la8 sols8 fas8 mi8 fas8 mi8 re8     | % c.69
+  dos8 mi8 la8 si,8 mi8 sols8 las,4 dos8                  | % c.70
+  re8 dos8 si,8 la,4 sols,8 fas,8 mi,8 fas,8              | % c.71
+  sols,8 la,8 si,8 dos8 res8 mi8 mi,4. } \bar "||"        | % c.72
 
-  %% cc. 65–68 · bajo de quintas (1ª vez, termina en Mi)
-  la,4 r4 re4                                             | % c.65
-  sols4 r4 dos4                                           | % c.66
-  fas4 r4 si,4                                            | % c.67
-  mi2. \bar "||"                                          | % c.68
+  %% (comentado) cc. 73–76 · bajo de quintas (1ª vez, termina en Mi)
+  % la,4 r4 re4                                             | % c.73
+  % sols4 r4 dos4                                           | % c.74
+  % fas4 r4 si,4                                            | % c.75
+  % mi2. \bar "||"                                          | % c.76
 
-  %% cc. 69–72 · bajo de quintas (2ª vez, termina en Mi)
-  la,4 r4 re4                                             | % c.69
-  sols4 r4 dos4                                           | % c.70
-  fas4 r4 si,4                                            | % c.71
-  mi2. \bar "||"                                          | % c.72
-
-  %% cc. 73–76 · bajo de quintas hacia Fa# menor (termina Do# Si# Do#)
+  %% cc. 73–76 · bajo de quintas (2ª vez, termina en Mi)
   la,4 r4 re4                                             | % c.73
-  sol4 r4 dos4                                            | % c.74
+  sols4 r4 dos4                                           | % c.74
   fas4 r4 si,4                                            | % c.75
-  dos4 sis,4 dos4                                         | % c.76
+  mi2. \bar "||"                                          | % c.76
 
-  %% cc. 77–92 · Fa# menor
-  \celulamenor \bar "||"     % cc. 77–80 · variación en Fa# menor
-  \celulamenor \bar "||"     % cc. 81–84 · A en tresillos
-  \celulamenor \bar "||"     % cc. 85–88 · S y A en tresillos
-  \celulamenora              % cc. 89–92 · con la 4ª voz, vuelta a La
+  %% cc. 77–80 · bajo de quintas hacia Fa# menor (termina Do# Si# Do#)
+  la,4 r4 re4                                             | % c.77
+  sol4 r4 dos4                                            | % c.78
+  fas4 r4 si,4                                            | % c.79
+  dos4 sis,4 dos4                                         | % c.80
 
-  %% cc. 93–97 · final: Si – Do# – Re – Mi – La
-  si,2.                                                   | % c.93
-  dos2.                                                   | % c.94
-  re2.                                                    | % c.95
-  mi2~ <mi, mi>4                                          | % c.96   (Mi2 añadido en el 3er tiempo)
-  la,2.                                                   | % c.97
+  %% cc. 81–96 · Fa# menor
+  \celulamenor \bar "||"     % cc. 81–84 · variación en Fa# menor
+  \celulamenor \bar "||"     % cc. 85–88 · A en tresillos
+  \celulamenor \bar "||"     % cc. 89–92 · S y A en tresillos
+  \celulamenora              % cc. 93–96 · con la 4ª voz, vuelta a La
+
+  %% cc. 97–101 · final: Si – Do# – Re – Mi – La
+  si,2.                                                   | % c.97
+  dos2.                                                   | % c.98
+  re2.                                                    | % c.99
+  mi2~ <mi, mi>4                                          | % c.100   (Mi2 añadido en el 3er tiempo)
+  la,2.                                                   | % c.101
   \bar "|."
 }
 
