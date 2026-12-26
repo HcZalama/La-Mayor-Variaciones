@@ -174,5 +174,5 @@ musica = \new PianoStaff << \superior \inferior >>
 %% 2. AUDIO (MIDI → MP3), con articulación
 \score {
   \articulate \musica
-  \midi { \tempo 4 = 69 }
+  \midi { \tempo 4 = 68 }
 }
