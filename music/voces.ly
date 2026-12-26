@@ -1,6 +1,6 @@
 %% ===========================================================
 %%  voces.ly — AQUÍ SE COMPONE
-%%  25 bloques de 4 compases (cc. 1–100) + compás final (c.101).
+%%  26 bloques de 4 compases (cc. 1–104) + compás final (c.105).
 %%  2 bloques = 1 sistema de 8 compases · 4 sistemas por página.
 %%
 %%  \bloque {S} {A} {X} {Y}   las 4 voces, siempre en este orden
@@ -134,19 +134,19 @@ material = {
 
   %% ── Bloque 8 · cc. 29–32 · S + A
   \bloque
-    {                                                       % S
-      dos4 la'8 sol8 fas8 mi8                             | % c.29
-      mi8 re8 dos8 mi8 las,8. fas'16                      | % c.30
-      fas16 mi16 re8 mi16 re16 dos8 la16 si32 dos32 re8   | % c.31
-      re16 dos16 si8 dos16 si16 la8 si16 la16 sols16 si16 | % c.32
+    {                                                     % S
+      dos4 la'8 sol8 fas8 mi8                           | % c.29
+      mi8 re8 dos8 mi8 las,8. fas'16                    | % c.30
+      fas16 mi16 re8 mi16 re16 dos8 la16 si32 dos32 re8 | % c.31
+      re16 dos16 si8 dos16 si16 la8 si16 la8 sols16     | % c.32
     }
-    {                                                       % A
-      mi4 r4 la4                                          | % c.29
-      sol8 fas8 mi8 sol8 fas8 dos8                        | % c.30
-      re16 dos16 si8 sols'16 fas16 mi8 fas8 fas,8         | % c.31
-      fas'16 mi16 re8 mi16 re16 dos8 re16 dos16 si16 re16 | % c.32
+    {                                                     % A
+      mi4 r4 la4                                        | % c.29
+      sol8 fas8 mi8 sol8 fas8 dos8                      | % c.30
+      re16 dos16 si8 sols'16 fas16 mi8 fas8 fas,8       | % c.31
+      fas'16 mi16 re8 mi16 re16 dos8 re16 mi16 si8      | % c.32
     }
-    \vacio \vacio                                           % X Y
+    \vacio \vacio                                         % X Y
 
   %% ═══ SISTEMA 5 · cc. 33–40 ═══════════════════════════════
   %% ── Bloque 9 · cc. 33–36 · S + A
@@ -209,7 +209,7 @@ material = {
     {                                                    % A
       \tuplet 3/2 4 { la4. mi4 mi8 fas8 mi8 fas8       | % c.45
       mi4. re4. dos8 r8 las8                           | % c.46
-      si4 re8 dos4 mis8 fas4.                          | % c.47
+      si8 r8 re8 dos8 r8 mis8 fas4.                    | % c.47
       mi4 sols,8 la8 si8 dos8 re4. }                   | % c.48
     }
     \vacio \vacio                                        % X Y
@@ -304,7 +304,7 @@ material = {
       \tuplet 3/2 4 { dos2. re4.         | % c.69
       la'4. sols4 si8 fas8 sols8 las8    | % c.70
       fas4 sols8 la8 dos,8 mi8 la4.      | % c.71
-      si4. r8 la8 sols8 sols8 si,8 re8 } | % c.72
+      si4. la8 si8 la8  sols8 si,8 re8 } | % c.72
     }
     \vacio \vacio                          % X Y
 
@@ -328,15 +328,15 @@ material = {
   %% ── Bloque 19 · cc. 73–76 · S + A · bajo de quintas (2ª vez)
   \bloque
     {                                                                      % S
-      la4 dos,8 la8 fas8 re'16 dos16                                     | % c.73
+      mi4 dos8 la8 fas8 re'16 dos16                                     | % c.73
       si16 la16 sols16 la16 si8 sols8 mi8 dos'16 si16                    | % c.74
       la16 sols16 fas16 sols16 la8 fas8 mi16 res16 si'16 la16            | % c.75
       sols16 fas16 mi16 fas16 sols16 fas16 mi16 fas16 sols8 fas16 sols16 | % c.76
     }
     {                                                                      % A
-      dos4 r16 mi16 re16 dos16 re8 r8                                    | % c.73
-      r4 r16 re16 dos16 si16 dos8 r8                                     | % c.74
-      r4 r16 dos16 si16 la16 sols16 fas16 r8                             | % c.75
+      dos4 r16 re16 dos16 mi16 re8 fas8~                                 | % c.73
+      fas8 r8 r16 dos16 si16 re16  dos8 mi8~                              | % c.74
+      mi8 r8 r16 si16 la16 dos16 si8 r8                                  | % c.75
       si16 la16 sols16 la16 si16 la16 sols16 la16 si8 la16 si16          | % c.76
     }
     \vacio \vacio                                                          % X Y
@@ -347,7 +347,7 @@ material = {
       la4 dos,8 mi8 fas8 la8~                     | % c.77
       la8 sol8 si,8 re8 mi8 sol8~                 | % c.78
       sol8 fas8 las,8 dos8 re8 fas8               | % c.79
-      mis4 fas8 la8 sols8 mis'8                   | % c.80
+      mis4 fas8 la8 sols4                         | % c.80
     }
     {                                               % A
       dos4 r4 re8 dos8                            | % c.77
@@ -358,97 +358,113 @@ material = {
     \vacio \vacio                                   % X Y
 
   %% ═══ SISTEMA 11 · cc. 81–88 ══════════════════════════════
-  %% ── Bloque 21 · cc. 81–84 · S + A · Fa# menor
+  %% ── Bloque 21 · cc. 81–84 · S + A
+  \bloque
+    {                                               % S
+      la4 dos,8 mi8 fas8 la8~                     | % c.81
+      la8 sol8 si,8 re8 mi8 sol8~                 | % c.82
+      sol8 fas8 las,8 dos8 re8 fas8               | % c.83
+      mis4 fas8 la8 sols8 mis'8                   | % c.84
+    }
+    {                                               % A
+      dos4 r4 re8 dos8                            | % c.81
+      si4 r4 dos8 si8                             | % c.82
+      las4 r4 si8 la8                             | % c.83
+      sols8 dos8 res8 fas8 mis16 res16 dos16 si16 | % c.84
+    }
+    \vacio \vacio                                   % X Y
+
+  %% ── Bloque 22 · cc. 85–88 · S + A · Fa# menor
   \bloque
     {                                        % S
-      fas8 mi16 re16 dos8 si8 la8 sols8    | % c.81
-      la8 dos8 re8 la8 sols8 si8           | % c.82
-      dos8 si8 mi4 re4                     | % c.83
-      dos4 r8 dos16 dos16 dos8 dos16 dos16 | % c.84
+      fas8 mi16 re16 dos8 si8 la8 sols8    | % c.85
+      la8 dos8 re8 la8 sols8 si8           | % c.86
+      dos8 si8 mi4 re4                     | % c.87
+      dos4 r8 dos16 dos16 dos8 dos16 dos16 | % c.88
     }
     {                                        % A
-      la4 r4 mis'4                         | % c.81
-      fas8 mis8 fas4 re8 sols,8            | % c.82
-      sols'4 dos,8 mi8 sols8 fas8          | % c.83
-      mis4 r2                              | % c.84
+      la4 r4 mis'4                         | % c.85
+      fas8 mis8 fas4 re8 sols,8            | % c.86
+      sols'4 dos,8 mi8 sols8 fas8          | % c.87
+      mis4 r2                              | % c.88
     }
     \vacio \vacio                            % X Y
 
-  %% ── Bloque 22 · cc. 85–88 · S + A en tresillos · Fa# menor
+  %% ═══ SISTEMA 12 · cc. 89–96 ══════════════════════════════
+  %% ── Bloque 23 · cc. 89–92 · S + A en tresillos · Fa# menor
   \bloque
     {                                                             % S
-      la'2 sols4                                                | % c.85
-      fas2.                                                     | % c.86
-      mi2 re4                                                   | % c.87
-      dos4 res4 mis4                                            | % c.88
+      la'2 sols4                                                | % c.89
+      fas2.                                                     | % c.90
+      mi2 re4                                                   | % c.91
+      dos4 res4 mis4                                            | % c.92
     }
     {                                                             % A
-      \tuplet 3/2 4 { fas4 sols8 la8 sols8 fas8 mis8 res8 mis8  | % c.85
-      \omit TupletNumber fas8 dos8 si8 la8 si8 dos8 re8 si8 la8 | % c.86
-      \aInf sols8 la8 si8 dos8 la8 sols8 fas8 sols8 fas8        | % c.87
-      mis8 res8 mis8 fas8 mis8 fas8 sols8 dos8 si8 }            | % c.88
+      \tuplet 3/2 4 { fas4 sols8 la8 sols8 fas8 mis8 res8 mis8  | % c.89
+      \omit TupletNumber fas8 dos8 si8 la8 si8 dos8 re8 si8 la8 | % c.90
+      \aInf sols8 la8 si8 dos8 la8 sols8 fas8 sols8 fas8        | % c.91
+      mis8 res8 mis8 fas8 mis8 fas8 sols8 dos8 si8 }            | % c.92
     }
     \vacio \vacio                                                 % X Y
 
-  %% ═══ SISTEMA 12 · cc. 89–96 ══════════════════════════════
-  %% ── Bloque 23 · cc. 89–92 · S y A en tresillos · Fa# menor
+  %% ── Bloque 24 · cc. 93–96 · S y A en tresillos · Fa# menor
   \bloque
     {                                                                                              % S
-      \tuplet 3/2 4 { fas4. fas8 mis8 fas8 mi8 la,8 mi'8                                         | % c.89
-      fas8 re8 dos8 re8 do8 re8~ re8 mi16 fas16 sol8                                             | % c.90
-      sol8 fas8 sol8 la8 do,8 fas8 sol8 si,8 re8                                                 | % c.91
-      dos4. } r8 dos16 dos16 dos8 dos16 dos16                                                    | % c.92
+      \tuplet 3/2 4 { fas4. fas8 mis8 fas8 mi8 la,8 mi'8                                         | % c.93
+      fas8 re8 dos8 re8 do8 re8~ re8 mi16 fas16 sol8                                             | % c.94
+      sol8 fas8 sol8 la8 re,8 fas8 sol8 si,8 re8                                                 | % c.95
+      dos4. } r8 dos16 dos16 dos8 dos16 dos16                                                    | % c.96
     }
     {                                                                                              % A
-      \aSup \undo \omit TupletNumber \tuplet 3/2 4 { la8 la'8 sols8 la8 sols8 la8 sols8 mi8 dos8 | % c.89
-      re8 fas8 mi8 fas8 mi8 fas8 re8 si8 sol8                                                    | % c.90
-      do8 re8 si8 do8 re8 la'8 sol8 re8 sol8                                                     | % c.91
-      mis4.\prall} r4 r4                                                                         | % c.92
+      \aSup \undo \omit TupletNumber \tuplet 3/2 4 { la8 la'8 sols8 la8 sols8 la8 sols8 mi8 dos8 | % c.93
+      re8 fas8 mi8 fas8 mi8 fas8 sol8 sol,8 re'8                                                 | % c.94
+      do8 re8 si8 do8 fas8 mi8 re8 sol8 fas8                                                     | % c.95
+      mis4.\prall} r4 r4                                                                         | % c.96
     }
     \vacio \vacio                                                                                  % X Y
 
-  %% ── Bloque 24 · cc. 93–96 · S + X e Y en el pentagrama del bajo · vuelta a La
+  %% ═══ SISTEMA 13 · cc. 97–104 ═════════════════════════════
+  %% ── Bloque 25 · cc. 97–100 · S + X e Y en el pentagrama del bajo · vuelta a La
   \bloque
     {                                                                             % S
-      dos'8 la8 la8 fas8 sols16 la16 sols16 la16                                | % c.93
-      sol16 dos,16 sol'16 dos,16 re16 fas16 fas16 la16 si16 res,16 si'16 res,16 | % c.94
-      mi16 sol16 sol16 si16 dos16 mi,16 sol16 dos16 re16 fas16 mi16 re16        | % c.95
-      dos8 r8 r16 re16 dos16 si16 la8. r16                                      | % c.96
+      dos'8 la8 la8 fas8 sols16 la16 sols16 la16                                | % c.97
+      sol16 dos,16 sol'16 dos,16 re16 fas16 fas16 la16 si16 res,16 si'16 res,16 | % c.98
+      mi16 sol16 sol16 si16 dos16 mi,16 sol16 dos16 re16 fas,16 mi16 re16        | % c.99
+      dos8 r8 r16 re'16 dos16 si16 la8. r16                                      | % c.100
     }
     \vacio                                                                        % A
-    \fixed do {                                                                   % X
-      \xInf \voiceThree s2.                                                     | % c.93
-      mi4 fas4 fas4                                                             | % c.94
-      sol4 mi4 r4                                                               | % c.95
-      dos'2 res'8. r16                                                          | % c.96
+    \fixed do' {                                                                   % X
+      \xInf \voiceThree s2.                                                     | % c.97
+      mi4 fas4 fas4                                                             | % c.98
+      sol4 mi4 r4                                                               | % c.99
+      dos'2 res'8. r16                                                          | % c.100
     }
     {                                                                             % Y
-      r2.                                                                       | % c.93
-      \yInf sol'4 fas4 la4                                                      | % c.94
-      sol4 sol4 fas8 \ySup sol'16 fas16                                         | % c.95
-      mis2 fas8. r16                                                            | % c.96
+      r2.                                                                       | % c.97
+      \yInf sol''4 fas4 la4                                                      | % c.98
+      sol4 sol4 fas8 \ySup sol16 fas16                                         | % c.99
+      mis2 fas8. r16                                                            | % c.100
     }
 
-  %% ═══ SISTEMA 13 · cc. 97–104 ═════════════════════════════
-  %% ── Bloque 25 · cc. 97–100 · final: arpegios sobre Si–Do#–Re–Mi
+  %% ── Bloque 26 · cc. 101–104 · final: arpegios sobre Si–Do#–Re–Mi
   \bloque
     \fixed do {                                                                        % S
-      \voiceOne r4 si''16 sols''16 fas''16 re''16 si'16 sols'16 fas'16 re'16         | % c.97
-      r4 si''16 sols''16 mis''16 dos''16 si'16 sols'16 mis'16 dos'16                 | % c.98
-      r4 la''16 fas''16 re''16 la'16 si'16 fas'16 re'16 si'16                        | % c.99
-      r8. si''16 si''16 sols''16 mi''16 si'16 mi''16 sols''16 si''16 mi'''32 re'''32 | % c.100
+      \voiceOne r4 si''16 sols''16 fas''16 re''16 si'16 sols'16 fas'16 re'16         | % c.101
+      r4 si''16 sols''16 mis''16 dos''16 si'16 sols'16 mis'16 dos'16                 | % c.102
+      r4 la''16 fas''16 re''16 la'16 si'16 fas'16 re'16 si'16                        | % c.103
+      r8. si''16 si''16 sols''16 mi''16 si'16 mi''16 sols''16 si''16 mi'''32 re'''32 | % c.104
     }
     \fixed do {                                                                        % A
-      \aSup s2.                                                                      | % c.97
-      s2.                                                                            | % c.98
-      s2.                                                                            | % c.99
-      s2.                                                                            | % c.100
+      \aSup s2.                                                                      | % c.101
+      s2.                                                                            | % c.102
+      s2.                                                                            | % c.103
+      s2.                                                                            | % c.104
     }
     \vacio \vacio                                                                      % X Y
 
-  %% ── c.101 · acorde final de La mayor (fuera de bloque)
-  \tag #'S \fixed do { dos'''2. | }      % c.101  Do#6
-  \tag #'A \fixed do { <la' mi''>2. | }  % c.101  La4 + Mi5
-  \tag #'X \fixed do { <la mi'>2. | }    % c.101  La3 + Mi4 (pentagrama del bajo)
-  \tag #'Y { s2. | }                     % c.101
+  %% ── c.105 · acorde final de La mayor (fuera de bloque)
+  \tag #'S \fixed do { dos'''2. | }      % c.105  Do#6
+  \tag #'A \fixed do { <la' mi''>2. | }  % c.105  La4 + Mi5
+  \tag #'X \fixed do { <la mi'>2. | }    % c.105  La3 + Mi4 (pentagrama del bajo)
+  \tag #'Y { s2. | }                     % c.105
 }

@@ -31,7 +31,7 @@ celula = { la,2 re4 | mi2 fas4 | si,4 dos4 re4 | mi2. | }
 celulamenor = { fas2 dos4  | la,4  re4 si,4  | mi4 la,4 si,4 | dos2.} 
 
 celulamenora = { fas2 dos4  | la,4  re4 si,4  | mi4 la,4 si,4 | dos2 do8. r16 } 
-
+celulamenorxd = { fas2 dos4  | la,4  re4 si,4  | mi4 la,4 si,4 | dos2.} 
  
 
 %% \bar es del Score: vale para los dos pentagramas.
@@ -57,7 +57,7 @@ bajo = {
   \bar "||"
 
   %% cc. 65–68
-  la4 sols4 la8 fas8                                        | % c.65
+  la4. sols8 la8 fas8                                        | % c.65
   dos4. si,16 dos16 re4                                   | % c.66
   sol,4 la,8 las,8 si,4                                   | % c.67
   dos4 re4 mi4 \bar "||"                                  | % c.68
@@ -66,7 +66,7 @@ bajo = {
   \tuplet 3/2 4 { la4 la8 sols8 fas8 mi8 fas8 mi8 re8     | % c.69
   dos8 mi8 la8 si,8 mi8 sols8 las,4 dos8                  | % c.70
   re8 dos8 si,8 la,4 sols,8 fas,8 mi,8 fas,8              | % c.71
-  sols,8 la,8 si,8 dos8 res8 mi8 mi,4. } \bar "||"        | % c.72
+  sols,8 la,8 si,8 dos4 res8 mi4. } \bar "||"        | % c.72
 
   %% (comentado) cc. 73–76 · bajo de quintas (1ª vez, termina en Mi)
   % la,4 r4 re4                                             | % c.73
@@ -80,24 +80,30 @@ bajo = {
   fas4 r4 si,4                                            | % c.75
   mi2. \bar "||"                                          | % c.76
 
-  %% cc. 77–80 · bajo de quintas hacia Fa# menor (termina Do# Si# Do#)
-  la,4 r4 re4                                             | % c.77
-  sol4 r4 dos4                                            | % c.78
-  fas4 r4 si,4                                            | % c.79
-  dos4 sis,4 dos4                                         | % c.80
+  %% cc. 77–80 · bajo de quintas (variación nueva)
+  la,4 r4 dos4                                            | % c.77
+  re4 r4 si,4                                             | % c.78
+  dos4 r4 la,4                                            | % c.79
+  si,4  re4 mi4                                           | % c.80
 
-  %% cc. 81–96 · Fa# menor
-  \celulamenor \bar "||"     % cc. 81–84 · variación en Fa# menor
-  \celulamenor \bar "||"     % cc. 85–88 · A en tresillos
-  \celulamenor \bar "||"     % cc. 89–92 · S y A en tresillos
-  \celulamenora              % cc. 93–96 · con la 4ª voz, vuelta a La
+  %% cc. 81–84 · bajo de quintas hacia Fa# menor (termina Do# Si# Do#)
+  la,4 r4 re4                                             | % c.81
+  sol4 r4 dos4                                            | % c.82
+  fas4 r4 si,4                                            | % c.83
+  dos4 sis,4 dos4                                         | % c.84
 
-  %% cc. 97–101 · final: Si – Do# – Re – Mi – La
-  si,2.                                                   | % c.97
-  dos2.                                                   | % c.98
-  re2.                                                    | % c.99
-  mi2~ <mi, mi>4                                          | % c.100   (Mi2 añadido en el 3er tiempo)
-  la,2.                                                   | % c.101
+  %% cc. 85–100 · Fa# menor
+  \celulamenor \bar "||"     % cc. 85–88 · variación en Fa# menor
+  \celulamenor \bar "||"     % cc. 89–92 · A en tresillos
+  \celulamenorxd \bar "||"     % cc. 93–96 · S y A en tresillos
+  \celulamenora              % cc. 97–100 · con la 4ª voz, vuelta a La
+
+  %% cc. 101–105 · final: Si – Do# – Re – Mi – La
+  si,2.                                                   | % c.101
+  dos2.                                                   | % c.102
+  re2.                                                    | % c.103
+  mi2~ <mi, mi>4                                          | % c.104   (Mi2 añadido en el 3er tiempo)
+  la,2.                                                   | % c.105
   \bar "|."
 }
 
